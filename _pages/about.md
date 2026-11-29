@@ -19,12 +19,12 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Senior Scientist at the USTC-Advanced Membrane Materials Institute, where I lead an R&D project on polymer optical films. I oversee formulation development, process optimization, and the transfer of lab-scale developments to production. Previously, I was a postdoctoral researcher at the University of Michigan, Ann Arbor, where I worked with the NSF COMPASS Center. I earned my Ph.D. in Chemical Engineering from Texas A&M University and my master’s degree in Polymer Science from Zhejiang University.
+I am a Senior Scientist at the Advanced Membrane Materials Institute, a research institute jointly established by University of Science and Technology of China and its industry partners, where I lead R&D projects on polymer optical films. I oversee formulation development, process optimization, and the transfer of lab-scale developments to production. Previously, I was a postdoctoral researcher at the University of Michigan, Ann Arbor, where I worked with the NSF COMPASS Center. I earned my Ph.D. in Chemical Engineering from Texas A&M University and my master’s degree in Polymer Science from Zhejiang University.
 
 My research focuses on how material structure and interfaces govern transport and performance in polymer and colloidal systems. My work spans membrane separations, controlled release, and fire safety. I am also exploring applications of AI in materials science and chemical engineering. I have authored or co-authored 23 papers, including 11 as first or corresponding author. According to Google Scholar, my publications have received over 920 citations with an h-index of 17 (as of 11/2026). I am a co-inventor on a granted patent and several patent applications. I also contribute to the research community through peer review and editorial service.
 
 # 💻 Experiences
-- *2025 - Current*, Senior Scientist, USTC-Advanced Membrane Materials Institute, Hefei, Anhui.
+- *2025 - Current*, Senior Scientist, Advanced Membrane Materials Institute, Hefei.
 - *2023 - 2024*, Postdoctoral Researcher Fellow, University of Michigan, Ann Arbor, MI.
 
 # 📖 Educations
@@ -151,7 +151,7 @@ My research focuses on how material structure and interfaces govern transport an
 </div>
 
 <div style="padding-left: 1.2em; text-indent: -1.2em; margin-bottom: 1em;">
-  •  <a href="https://doi.org/10.3390/polym16111481">Recent Developments in Nanocomposite Membranes Based on Carbon Dots</a>, <em>Polymers, 16, 2024, 1481.</em>
+  • <a href="https://doi.org/10.3390/polym16111481">Recent Developments in Nanocomposite Membranes Based on Carbon Dots</a>, <em>Polymers, 16, 2024, 1481.</em>
   <div style="margin-top: 0em; text-indent: 0;">S. He, Y. Meng, J. Liu, D. Huang, Y. Mi*, <strong>R. Ma</strong>*</div>
 </div>
 <div style="padding-left: 1.2em; text-indent: -1.2em; margin-bottom: 1em;">
@@ -160,9 +160,9 @@ My research focuses on how material structure and interfaces govern transport an
 </div>
 <div style="padding-left: 1.2em; text-indent: -1.2em; margin-bottom: 1em;">
   •  <a href="https://www.sciencedirect.com/science/article/abs/pii/S1383586623007785">Simultaneous regulation of pore size and surface charge of nanofiltration membrane using carbon quantum dots for improved selective separation</a>, <em>Sep. Purif. Technol. 317, 2023, 123870.</em>
-  <div style="margin-top: 0em; text-indent: 0;">Y. Mi, Y. Huang, S. He, <strong>R. Ma</strong>, Y. Meng, Z. Cao</div>
+  <div style="margin-top: 0em; text-indent: -1.2em;">Y. Mi, Y. Huang, S. He, <strong>R. Ma</strong>, Y. Meng, Z. Cao</div>
 </div>
-<div style="padding-left: 1.2em; text-indent: -1.2em; margin-bottom: 1em;">
+<div style="padding-left: 1.2em; text-indent: 0; margin-bottom: 1em;">
   •  <a href="https://doi.org/10.1021/acssuschemeng.2c01720">Sustainable and efficient manufacturing of metal-organic framework-based polymer nanocomposites by reactive extrusion</a>, <em>ACS Sustainable Chem. Eng.10, 2022, 7216.</em>
   <div style="margin-top: 0em; text-indent: 0;">Y. Quan, R. Shen, <strong>R. Ma</strong>, Z. Zhang, Q. Wang</div>
 </div>
