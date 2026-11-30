@@ -65,7 +65,7 @@ My research focuses on how material structure and interfaces govern transport an
 
 # 📝 Publications 
 
-\* Corresponding author, \# Equally contribution
+\* Corresponding author, \# Equal contribution
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Mater. Manuf. Process.</div><img src='images/DoE+ML.png' alt="Graph Abstract" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
